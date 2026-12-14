@@ -16,7 +16,7 @@ In this bioethics course, students applied consequentialist, deontological, and 
 
 Teaching assistant: **Principles of Scientific Reasoning** (introductory logic and probability; undergraduate; fall and spring 2021–22)
 
-##University of British Columbia
+## University of British Columbia
 
 Teaching assistant: **The Darwinian Revolution**
 
