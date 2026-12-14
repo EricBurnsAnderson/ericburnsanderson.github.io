@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "Eric Burns Anderson, Historian and Philosopher of Science"
 author_profile: true
 redirect_from: 
   - /about/
