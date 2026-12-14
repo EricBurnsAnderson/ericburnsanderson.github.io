@@ -10,9 +10,9 @@ In related research, I have explored the significance of bidirectional causal re
 
 ## Publications
 
-2024. “Invasion on So Grand a Scale: Darwin, Lyell, and Invasive Species.” Journal of the History of Biology 57 (April): 207–29. https://doi.org/10.1007/s10739-024-09772-w.
+2024. “Invasion on So Grand a Scale: Darwin, Lyell, and Invasive Species.” _Journal of the History of Biology_ 57 (April): 207–29. https://doi.org/10.1007/s10739-024-09772-w.
 
-Forthcoming: “Nonlinear contingency: Ants, fungi, and feedback.” In John Beatty, Alison McConwell, Michael Dietrich, and Roberta Millstein (eds.), Contingency Across the Life Sciences: How Accidents Can Be Consequential. University of Chicago Press.
+Forthcoming: “Nonlinear contingency: Ants, fungi, and feedback.” In John Beatty, Alison McConwell, Michael Dietrich, and Roberta Millstein (eds.), _Contingency Across the Life Sciences: How Accidents Can Be Consequential_. University of Chicago Press.
 
 ## Work in progress
 
