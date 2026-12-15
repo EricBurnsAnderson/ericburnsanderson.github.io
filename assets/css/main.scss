@@ -46,3 +46,19 @@ body {
 a {
   color: #1f3a5f;
 }
+
+h1, h2, h3, h4, h5, h6,
+.page__title,
+.archive__item-title,
+.author__name,
+.author__bio,
+.author__content,
+.author__urls,
+.author__urls-wrapper,
+.sidebar,
+.masthead,
+.greedy-nav,
+.page__content,
+.page__footer {
+  font-family: Georgia, "Times New Roman", serif !important;
+}
